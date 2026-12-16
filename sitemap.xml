@@ -40,6 +40,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://axion-cad.com/pricing/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://axion-cad.com/cs/cenik/"/>
   </url>
+  <url><loc>https://axion-cad.com/education/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://axion-cad.com/education/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://axion-cad.com/cs/skoly/"/>
+  </url>
   <url><loc>https://axion-cad.com/cs/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://axion-cad.com/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://axion-cad.com/cs/"/>
@@ -79,5 +83,9 @@
   <url><loc>https://axion-cad.com/cs/cenik/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://axion-cad.com/pricing/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://axion-cad.com/cs/cenik/"/>
+  </url>
+  <url><loc>https://axion-cad.com/cs/skoly/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://axion-cad.com/education/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://axion-cad.com/cs/skoly/"/>
   </url>
 </urlset>

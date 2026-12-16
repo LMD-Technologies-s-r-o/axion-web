@@ -24,7 +24,8 @@ OLD_CS_DOM = "https://axion-cad.cz/"
 PATHS = {"home": ("", ""), "features": ("features/", "funkce/"), "integrations": ("integrations/", "propojeni/"),
          "cases": ("cases/", "z-praxe/"), "deployment": ("deployment/", "nasazeni/"),
          "download": ("download/", "stazeni/"), "terms": ("terms/", "podminky/"), "privacy": ("privacy/", "ochrana-udaju/"),
-         "guide": ("guide/", "navod/"), "pricing": ("pricing/", "cenik/"), "thanks": ("thank-you/", "dekujeme/")}
+         "guide": ("guide/", "navod/"), "pricing": ("pricing/", "cenik/"), "thanks": ("thank-you/", "dekujeme/"),
+         "education": ("education/", "skoly/")}
 NOINDEX = {"thanks"}                                   # not in sitemap, robots noindex
 
 PAGES = {
@@ -62,6 +63,11 @@ PAGES = {
          "Axion plans for SOLIDWORKS designers: Start without AI, Plus with the AI design assistant, Pro for demanding engineers. Monthly or yearly, prices incl. VAT, cancel anytime."),
   "cs": ("Ceník: balíčky Start, Plus a Pro | Axion",
          "Balíčky Axionu pro konstruktéry v SOLIDWORKS: Start bez AI, Plus s AI asistentem, Pro pro náročné. Měsíčně nebo ročně, ceny vč. DPH, zrušení kdykoli.")},
+ "education": {
+  "en": ("Axion for schools – free education licence for SOLIDWORKS | Axion",
+         "Students and teachers get Axion, the AI design assistant inside SOLIDWORKS, free for study and teaching. Register with your school e-mail."),
+  "cs": ("Axion pro školy – výuková licence zdarma pro SOLIDWORKS | Axion",
+         "Studenti a učitelé dostanou Axion, AI asistenta konstruktéra v SOLIDWORKS, zdarma pro studium a výuku. Stačí školní e-mail.")},
  "thanks": {
   "en": ("Thank you for your purchase | Axion", "Your Axion licence key is on its way by e-mail."),
   "cs": ("Děkujeme za nákup | Axion", "Licenční klíč k Axionu vám posíláme e-mailem.")},
