@@ -29,7 +29,7 @@ Web produktu **Axion** (LMD Technologies s.r.o.) na **https://axion-cad.com**. O
 
 ## Struktura
 - `index.html` (úvod), `features/`, `integrations/`, `cases/`, `deployment/` – anglické stránky (zdroj).
-- `assets/site.css`, `assets/site.js` (+ český slovník `var CS={...}`), `assets/img/`, favicon, `og-*.png` (náhled pro sdílení).
+- `assets/site.css`, `assets/site.js` (+ český slovník `var CS={...}`); odkazy na ně mají `?v=<datum>` – **při změně site.js/css zvýšit `v` ve všech EN stránkách** (jinak prohlížeče drží starou verzi z cache), `assets/img/`, favicon, `og-*.png` (náhled pro sdílení).
 - `cs/` – česká verze, **generovaná** z EN stránek + slovníku. Sdílí `assets/` (o úroveň výš).
 - `tools/build.py` – generátor: SEO hlavička EN stránek (mezi `<!-- seo -->` a `<!-- /seo -->`) + celá česká verze v `cs/`,
   jeden `sitemap.xml` (oba jazyky), `robots.txt`, `404.html`; s argumentem i přesměrování v repu `axion-cz-redirect`. **Titulky a popisy stránek jsou v `PAGES` v build.py.**
